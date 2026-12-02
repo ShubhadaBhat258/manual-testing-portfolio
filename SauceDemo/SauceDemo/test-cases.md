@@ -1,14 +1,48 @@
 # SauceDemo – Manual Test Cases
 
-## 1. Test Case Overview
+## 1. Test Coverage Overview
 
+Total Planned Test Cases: 39
 Application: https://www.saucedemo.com/
 Testing Type: Manual Testing
 Test Environment: Web Browser
-Test Status: Not Executed
-
+Test Status: In Progress
 Objective: Verify the functionality of login, product listing, shopping cart and checkout.
 ---
+
+### Testing Modules
+
+| Module | Test Cases |
+|---|---:|
+| Login & Access | 7 |
+| Product Inventory & UI | 13 |
+| Shopping Cart & App State | 11 |
+| Checkout | 7 |
+| Logout | 1 |
+| TOTAL | 39 |
+
+### Test Accounts
+
+- standard_user
+- locked_out_user
+- problem_user
+- performance_glitch_user
+- error_user
+- visual_user
+
+Password for demo accounts: secret_sauce
+
+### Testing Types
+
+- Functional Testing
+- Negative Testing
+- Account-Based Testing
+- UI Testing
+- Exploratory Testing
+- Regression Testing
+- State Validation
+- Basic Performance Observation
+
 ## 2. Login Testing
 
 ### TC_LOGIN_001 – Login with valid credentials
