@@ -28,14 +28,20 @@ Execution Status: COMPLETED
 ## 3. Standard User – Additional Observations
 
 ### TC_CART_001 – Reset App State
-Cart was cleared after Reset App State. However, the product button remained as Remove instead of changing to Add to cart.
+Cart was cleared after Reset App State.
+However, the product button remained as Remove
+instead of changing to Add to cart.
+
 Further verification required.
 
 ### TC_CHECKOUT_006 – Order Confirmation
-Order confirmation page appeared successfully. The exact confirmation wording was not recorded. Further wording verification may be performed.
+Order confirmation page appeared successfully.
+The exact confirmation wording was not recorded.
+Further wording verification may be performed.
 
 ### TC_CHECKOUT_002 – Validation Procedure
-Expected validation message appeared. Test steps reviewed and simplified.
+Expected validation message appeared.
+Test steps reviewed and simplified.
 
 ## 4. Account-Based Testing
 
