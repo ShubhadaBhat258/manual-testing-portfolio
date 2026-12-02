@@ -1,121 +1,272 @@
-# SauceDemo – Test Execution Report
+# SauceDemo – Manual Software Testing Test Plan
 
 ## 1. Project Overview
 
-**Application:** SauceDemo  
-**Testing Type:** Manual Software Testing  
-**Testing Approach:** Functional, Negative, Exploratory, UI and Account-Based Testing  
-**Test Environment:** Web Browser  
-**Total Planned Test Cases:** 39  
-**Project Status:** In Progress
+This project focuses on manual testing of the
+SauceDemo e-commerce web application.
 
-## 2. Overall Test Execution Summary
+Application: https://www.saucedemo.com/
 
-| Module | Planned | Passed | Failed | Re-test | Not Run |
-|---|---:|---:|---:|---:|---:|
-| Login & Access | 7 | 6 | 0 | 0 | 1 |
-| Product Inventory & UI | 13 | 7 | 0 | 1 | 5 |
-| Shopping Cart & App State | 11 | 6 | 0 | 2 | 3 |
-| Checkout | 7 | 6 | 0 | 0 | 1 |
-| Logout | 1 | 1 | 0 | 0 | 0 |
-| **TOTAL** | **39** | **26** | **0** | **3** | **10** |
+Testing Type: Manual Software Testing
 
-## 3. Detailed Test Execution Register
+Testing Approach: Functional, Negative, Exploratory,
+Account-Based, UI and Application State Testing.
 
-| Test ID | Test Scenario | Test Account | Status |
-|---|---|---|---|
-| TC_LOGIN_001 | Login with valid credentials | standard_user | PASS |
-| TC_LOGIN_002 | Login with invalid username | standard_user | PASS |
-| TC_LOGIN_003 | Login with invalid password | standard_user | PASS |
-| TC_LOGIN_004 | Login without username | standard_user | PASS |
-| TC_LOGIN_005 | Login without password | standard_user | PASS |
-| TC_PRODUCT_001 | Verify inventory page | standard_user | PASS |
-| TC_PRODUCT_002 | View product details | standard_user | PASS |
-| TC_PRODUCT_003 | Navigate back to inventory | standard_user | PASS |
-| TC_PRODUCT_004 | Sort Name A–Z | standard_user | PASS |
-| TC_PRODUCT_005 | Sort Name Z–A | standard_user | PASS |
-| TC_PRODUCT_006 | Sort Price Low–High | standard_user | PASS |
-| TC_PRODUCT_007 | Sort Price High–Low | standard_user | PASS |
-| TC_CART_001 | Add one product | standard_user | PASS |
-| TC_CART_002 | Add multiple products | standard_user | PASS |
-| TC_CART_003 | Remove product from inventory | standard_user | PASS |
-| TC_CART_004 | Verify cart contents | standard_user | PASS |
-| TC_CART_005 | Remove product from cart | standard_user | PASS |
-| TC_CART_006 | Continue shopping | standard_user | PASS |
-| TC_CHECKOUT_001 | Proceed with valid details | standard_user | PASS |
-| TC_CHECKOUT_002 | Checkout without first name | standard_user | PASS |
-| TC_CHECKOUT_003 | Checkout without last name | standard_user | PASS |
-| TC_CHECKOUT_004 | Checkout without postal code | standard_user | PASS |
-| TC_CHECKOUT_005 | Verify order summary | standard_user | PASS |
-| TC_CHECKOUT_006 | Complete an order | standard_user | PASS |
-| TC_LOGOUT_001 | Logout from application | standard_user | PASS |
-| TC_ACC_001 | Verify locked-out user | locked_out_user | PASS |
-| TC_ACC_002 | Verify product details and images | problem_user | NOT RUN |
-| TC_ACC_003 | Verify cart operations | problem_user | NOT RUN |
-| TC_ACC_004 | Verify login response time | performance_glitch_user | NOT RUN |
-| TC_ACC_005 | Verify page navigation | performance_glitch_user | NOT RUN |
-| TC_ACC_006 | Verify sorting behaviour | error_user | RE-TEST |
-| TC_ACC_007 | Verify cart behaviour | error_user | RE-TEST |
-| TC_ACC_008 | Verify visual behaviour | visual_user | NOT RUN |
-| TC_UI_001 | Verify product name display | standard_user | NOT RUN |
-| TC_UI_002 | Verify product information consistency | standard_user | NOT RUN |
-| TC_RESET_001 | Verify Reset App State | standard_user | RE-TEST |
-| TC_RESET_002 | Verify reset after page reload | standard_user | NOT RUN |
-| TC_CART_007 | Add all six products individually | standard_user | NOT RUN |
-| TC_CHECKOUT_007 | Verify Cancel Checkout | standard_user | NOT RUN |
+Project Objective:
+To verify application functionality, identify
+unexpected behaviour, validate data accuracy
+and evaluate the overall user experience.
 
-## 4. Additional Testing Observations
+Total Planned Test Cases: 39
 
-### A. error_user – Exploratory Testing
+---
 
-The following behaviours were observed during exploratory testing:
+## 2. Test Objectives
 
-- Product details appeared to be missing in some instances.
-- Z–A sorting produced an error message.
-- Price sorting showed intermittent errors.
-- Sauce Labs Bolt T-Shirt could not be added to the cart.
-- Remove button did not work from the inventory page.
-- Product removal worked from the shopping cart page.
+- Verify the main application functionalities.
+- Validate login and logout functionality.
+- Verify product listing, details and sorting.
+- Test shopping cart and checkout workflows.
+- Validate mandatory field inputs and error messages.
+- Identify inconsistencies in product information.
+- Evaluate application behaviour across different
+  demo user accounts.
+- Verify UI consistency and application state.
+- Document and report reproducible defects.
+- Prepare test execution and summary reports.
 
-These observations require further verification and are not classified as general application defects.
+---
 
-### B. standard_user – Application State Observation
+## 3. Scope of Testing
 
-**TC_RESET_001 – Reset App State**
+### 3.1 In Scope
 
-Actual observation:
-- Shopping cart was cleared.
-- Product button remained as Remove instead of changing back to Add to cart.
+- Login and Logout
+- Product Inventory and Product Details
+- Product Sorting
+- Shopping Cart Operations
+- Checkout Process
+- Input Validation
+- Account-Based Testing
+- UI Testing
+- Application State Validation
+- Basic Performance Observation
 
-Status: RE-TEST
+### 3.2 Out of Scope
 
-### C. Checkout Observation
+- Performance and load testing
+- Security penetration testing
+- Backend API testing
+- Real payment gateway integration
+- Database-level testing
 
-**TC_CHECKOUT_006 – Complete an Order**
+---
 
-Actual result:
-- Order confirmation page appeared successfully.
-- Confirmation wording differed from the example in the test procedure.
+## 3.3 Test Coverage and Distribution
 
-Status: PASS
+The project includes 39 planned test cases.
 
-## 5. Testing Progress
+| Testing Module | Test Cases |
+|---|---:|
+| Login & Access | 7 |
+| Product Inventory & UI | 13 |
+| Shopping Cart & App State | 11 |
+| Checkout | 7 |
+| Logout | 1 |
+| TOTAL | 39 |
 
-- Original functional test cases: 25 completed.
-- Additional account-based and UI testing: In progress.
-- Total planned test cases: 39.
-- Confirmed passed: 26.
-- Re-test required: 3.
-- Not executed: 10.
+---
 
-## 6. Next Testing Activities
+## 3.4 Test Accounts
 
-1. Verify product behaviour using problem_user.
-2. Test performance_glitch_user.
-3. Re-test sorting and cart behaviour using error_user.
-4. Test visual behaviour using visual_user.
-5. Complete UI and application-state testing.
-6. Execute the remaining additional functional test cases.
-7. Document verified defects with screenshots and reproduction steps.
+The following demo accounts will be used to
+verify different application behaviours.
 
-**Final Deliverable:** Consolidated test execution report, test cases and defect documentation.
+1. standard_user
+2. locked_out_user
+3. problem_user
+4. performance_glitch_user
+5. error_user
+6. visual_user
+
+Demo password: secret_sauce
+
+Purpose:
+- standard_user: Normal functional testing.
+- locked_out_user: Login restriction testing.
+- problem_user: Product and cart behaviour testing.
+- performance_glitch_user: Response time observations.
+- error_user: Sorting and cart behaviour testing.
+- visual_user: UI and visual consistency testing.
+
+---
+
+## 4. Testing Types
+
+The following testing approaches will be used:
+
+- Functional Testing
+- Negative Testing
+- Account-Based Testing
+- Exploratory Testing
+- UI Testing
+- Regression Testing
+- Application State Validation
+- Basic Performance Observation
+- Data Verification
+
+---
+
+## 5. Test Approach
+
+Testing will be performed manually using
+defined test scenarios and test cases.
+
+### 5.1 Functional Testing
+
+Each application feature will be tested against
+its expected functionality.
+
+### 5.2 Account-Based Testing
+
+Multiple demo accounts will be used to identify
+differences in application behaviour.
+
+standard_user will be used as the baseline for
+normal functional testing.
+
+Special accounts will be used to explore
+login restrictions, product inconsistencies,
+cart behaviour and visual issues.
+
+### 5.3 UI and Data Validation
+
+Product names, images, descriptions and prices
+will be checked across different application pages.
+
+Product sorting, button behaviour and
+application state will also be verified.
+
+### 5.4 Defect Reporting
+
+Unexpected and reproducible behaviour will be
+documented with:
+
+- Defect ID
+- Test Case ID
+- Test account
+- Steps to reproduce
+- Expected result
+- Actual result
+- Severity and priority
+- Screenshot or supporting evidence
+
+Account-specific demo behaviour will be
+distinguished from general application defects.
+
+### 5.5 Test Result Classification
+
+Each test execution will be recorded using:
+
+- PASS – Actual result matches expected result.
+- FAIL – Actual result does not match expected result.
+- RE-TEST – Additional verification is required.
+- NOT RUN – Test has not yet been executed.
+
+---
+
+## 6. Test Environment
+
+- Application: SauceDemo
+- Application URL: https://www.saucedemo.com/
+- Testing Type: Manual Testing
+- Browser: To be recorded during execution.
+- Operating System: To be recorded during execution.
+- Test Accounts: Six SauceDemo demo accounts.
+- Test Data: Demo customer information.
+
+Testing evidence and execution results
+will be maintained in GitHub.
+
+---
+
+## 7. Test Tools
+
+- GitHub – Test documentation and version control.
+- Web Browser – Application testing.
+- Microsoft Excel – Test data and result tracking.
+- Screenshots – Supporting test evidence.
+- Azure DevOps / JIRA – Reference for test management
+  and defect reporting practices.
+
+---
+
+## 8. Test Deliverables
+
+The following deliverables will be maintained:
+
+- Test Plan
+- Test Cases
+- Consolidated Test Execution Report
+- Account-Based Testing Results
+- UI Testing Results
+- Defect Reports
+- Screenshots and Supporting Evidence
+- Final Test Summary Report
+
+---
+
+## 9. Entry Criteria
+
+Testing can begin when:
+
+- The application is accessible.
+- Test accounts are available.
+- Test scenarios and test cases are prepared.
+- Required test data is available.
+- Browser and test environment are ready.
+
+---
+
+## 10. Exit Criteria
+
+Testing will be considered complete when:
+
+- All planned test cases have been executed.
+- Actual results have been documented.
+- Failed and unexpected scenarios have been reviewed.
+- Re-test activities have been completed where possible.
+- Verified defects have been documented.
+- Test execution and summary reports are prepared.
+
+---
+
+## 11. Project Status
+
+Total Planned Test Cases: 39
+
+Standard User Testing: 25 completed.
+
+Additional Account-Based Testing:
+In Progress.
+
+UI and Application State Testing:
+In Progress.
+
+Test Execution Report: In Progress.
+
+Defect Documentation: Pending verification.
+
+Final Test Summary: Pending.
+
+Overall Project Status: IN PROGRESS.
+
+---
+
+## 12. Project Repository
+
+GitHub Repository:
+https://github.com/ShubhadaBhat258/manual-testing-portfolio
+
+Project Folder:
+SauceDemo
