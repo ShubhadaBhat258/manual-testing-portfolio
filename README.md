@@ -31,14 +31,6 @@ ensuring a consistent user experience.
 - Application State Validation
 - Data Verification
 
-## Project Progress
-
-- 39 test cases planned.
-- 25 standard-user functional tests executed.
-- Additional account-based testing in progress.
-- Exploratory observations documented.
-- UI and application state testing planned.
-
 ## Test Documentation
 
 | Document | Description |
@@ -47,13 +39,7 @@ ensuring a consistent user experience.
 | [Test Cases](./SauceDemo/test-cases.md) | Test scenarios, steps and expected results |
 | [Test Execution](./SauceDemo/test-execution.md) | Actual execution results and observations |
 
-## Test Environment
-
-- Application: SauceDemo
-- Testing: Manual
-- Browser: Web Browser
-- Documentation: GitHub
-
+  
 ## About Me
 
 I am an IT professional with experience in
