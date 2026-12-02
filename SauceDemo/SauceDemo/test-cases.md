@@ -3,10 +3,15 @@
 ## 1. Test Coverage Overview
 
 Total Planned Test Cases: 39
+
 Application: https://www.saucedemo.com/
+
 Testing Type: Manual Testing
+
 Test Environment: Web Browser
+
 Test Status: In Progress
+
 Objective: Verify the functionality of login, product listing, shopping cart and checkout.
 ---
 
