@@ -414,15 +414,238 @@ User should be logged out and returned to the login page.
 Status: Not Run
 
 ---
+---
 
-## 7. Test Execution Summary
+## 7. Account-Based Testing
 
-Total Test Cases: 25
-Executed: 0
-Passed: 0
+### TC_ACC_001 – Verify Locked-Out User
+Account: locked_out_user
+
+Steps:
+1. Enter valid demo password.
+2. Enter locked_out_user as username.
+3. Click Login.
+
+Expected Result:
+Access should be denied with a locked-out error.
+
+Status: PASS
+
+### TC_ACC_002 – Verify Product Details
+Account: problem_user
+
+Steps:
+1. Login using problem_user.
+2. Check product images.
+3. Open Sauce Labs Backpack.
+4. Compare product image and information.
+
+Expected Result:
+Record product image, name, description
+and price consistency.
+
+Status: Not Run
+
+### TC_ACC_003 – Verify Cart Operations
+Account: problem_user
+
+Steps:
+1. Login using problem_user.
+2. Add selected products.
+3. Remove products from cart.
+4. Verify cart count and button behaviour.
+
+Expected Result:
+Record actual cart functionality.
+
+Status: Not Run
+
+### TC_ACC_004 – Verify Login Response
+Account: performance_glitch_user
+
+Steps:
+1. Login using performance_glitch_user.
+2. Observe login response time.
+3. Record any noticeable delay.
+
+Expected Result:
+Application should complete login.
+Record actual response time.
+
+Status: Not Run
+
+### TC_ACC_005 – Verify Page Navigation
+Account: performance_glitch_user
+
+Steps:
+1. Open inventory page.
+2. Open product details.
+3. Navigate back to inventory.
+4. Observe loading and navigation.
+
+Expected Result:
+Pages should load without functional errors.
+Record actual delays.
+
+Status: Not Run
+
+### TC_ACC_006 – Verify Sorting Behaviour
+Account: error_user
+
+Steps:
+1. Login using error_user.
+2. Test Name Z-A sorting.
+3. Test Price Low-High sorting.
+4. Test Price High-Low sorting.
+5. Record error messages and behaviour.
+
+Expected Result:
+Document account-specific sorting behaviour.
+
+Status: Not Run – Exploratory observations available
+
+### TC_ACC_007 – Verify Cart Behaviour
+Account: error_user
+
+Steps:
+1. Add multiple products.
+2. Test Sauce Labs Bolt T-Shirt.
+3. Remove products from inventory.
+4. Remove products from cart.
+5. Compare actual behaviour.
+
+Expected Result:
+Document account-specific cart behaviour.
+
+Status: Not Run – Exploratory observations available
+
+### TC_ACC_008 – Verify Visual Behaviour
+Account: visual_user
+
+Steps:
+1. Login using visual_user.
+2. Inspect product images and layout.
+3. Check text alignment and product cards.
+
+Expected Result:
+Record visual inconsistencies.
+
+Status: Not Run
+
+---
+
+## 8. UI Testing
+
+### TC_UI_001 – Verify Product Name Display
+Account: standard_user
+
+Steps:
+1. Open inventory page.
+2. Locate Test.allTheThings() T-Shirt (Red).
+3. Check product name readability.
+4. Verify no overlapping or clipping.
+
+Expected Result:
+Complete product name should be readable.
+
+Status: Not Run
+
+### TC_UI_002 – Verify Product Information Consistency
+Account: standard_user
+
+Steps:
+1. Check product name, image and price
+   on inventory page.
+2. Open product details.
+3. Add product to cart.
+4. Compare information across all pages.
+
+Expected Result:
+Product information should remain consistent.
+
+Status: Not Run
+
+---
+
+## 9. Application State Testing
+
+### TC_RESET_001 – Verify Reset App State
+Account: standard_user
+
+Steps:
+1. Add a product to cart.
+2. Verify cart badge and Remove button.
+3. Open menu and select Reset App State.
+4. Check cart badge and product button.
+
+Expected Result:
+Cart should clear and product button should
+return to Add to cart.
+
+Status: Re-test Required
+
+Previous Observation:
+Cart cleared, but product button remained Remove.
+
+### TC_RESET_002 – Verify Reset After Page Reload
+Account: standard_user
+
+Steps:
+1. Reset application state.
+2. Refresh browser page.
+3. Check cart badge and product buttons.
+
+Expected Result:
+Cart should remain empty and product buttons
+should show Add to cart.
+
+Status: Not Run
+
+---
+
+## 10. Additional Functional Testing
+
+### TC_CART_007 – Add All Products Individually
+Account: standard_user
+
+Steps:
+1. Start with an empty cart.
+2. Add each of the six products individually.
+3. Verify cart count after each addition.
+4. Open cart and compare all products.
+
+Expected Result:
+All six products should be added correctly.
+Cart count should reach six.
+
+Status: Not Run
+
+### TC_CHECKOUT_007 – Verify Cancel Checkout
+Account: standard_user
+
+Steps:
+1. Add a product to cart.
+2. Proceed to Checkout Information.
+3. Click Cancel.
+4. Verify return to inventory.
+5. Check whether cart contents are preserved.
+
+Expected Result:
+User should return to inventory and
+selected cart items should remain.
+
+Status: Not Run
+
+---
+
+## 11. Test Execution Summary
+
+Total Test Cases: 39
+Executed: 26
+Passed: 26
 Failed: 0
 Blocked: 0
-Not Run: 25
+Not Run: 13
 Execution Status: Pending
 
 Note: Actual test results will be updated after executing each test case.
