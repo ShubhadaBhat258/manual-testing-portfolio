@@ -1,4 +1,4 @@
-# Manual QA Testing Portfolio
+# Shubhada Bhat – QA Testing Portfolio
 
 **Software Testing | Manual QA | Functional Testing | Data Validation**
 
