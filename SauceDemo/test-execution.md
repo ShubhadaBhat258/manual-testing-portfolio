@@ -7,18 +7,18 @@
 **Testing Approach:** Functional, Negative, Exploratory, UI and Account-Based Testing  
 **Test Environment:** Web Browser  
 **Total Planned Test Cases:** 39  
-**Project Status:** In Progress
+**Project Status:** Execution Completed – Defect Documentation in Progress
 
 ## 2. Overall Test Execution Summary
 
 | Module | Planned | Passed | Failed | Re-test | Not Run |
 |---|---:|---:|---:|---:|---:|
-| Login & Access | 7 | 6 | 0 | 0 | 1 |
-| Product Inventory & UI | 13 | 7 | 0 | 1 | 5 |
-| Shopping Cart & App State | 11 | 6 | 0 | 2 | 3 |
-| Checkout | 7 | 6 | 0 | 0 | 1 |
+| Login & Access | 7 | 6 | 1 | 0 | 0 |
+| Product Inventory & UI | 13 | 9 | 3 | 1 | 0 |
+| Shopping Cart & App State | 11 | 8 | 1 | 2 | 0 |
+| Checkout | 7 | 7 | 0 | 0 | 0 |
 | Logout | 1 | 1 | 0 | 0 | 0 |
-| **TOTAL** | **39** | **26** | **0** | **3** | **10** |
+| **TOTAL** | **39** | **31** | **5** | **3** | **0** |
 
 ## 3. Detailed Test Execution Register
 
@@ -50,72 +50,143 @@
 | TC_CHECKOUT_006 | Complete an order | standard_user | PASS |
 | TC_LOGOUT_001 | Logout from application | standard_user | PASS |
 | TC_ACC_001 | Verify locked-out user | locked_out_user | PASS |
-| TC_ACC_002 | Verify product details and images | problem_user | NOT RUN |
-| TC_ACC_003 | Verify cart operations | problem_user | NOT RUN |
-| TC_ACC_004 | Verify login response time | performance_glitch_user | NOT RUN |
-| TC_ACC_005 | Verify page navigation | performance_glitch_user | NOT RUN |
+| TC_ACC_002 | Verify product details and images | problem_user | FAIL |
+| TC_ACC_003 | Verify cart operations | problem_user | FAIL |
+| TC_ACC_004 | Verify login response time | performance_glitch_user | FAIL |
+| TC_ACC_005 | Verify page navigation | performance_glitch_user | FAIL |
 | TC_ACC_006 | Verify sorting behaviour | error_user | RE-TEST |
 | TC_ACC_007 | Verify cart behaviour | error_user | RE-TEST |
-| TC_ACC_008 | Verify visual behaviour | visual_user | NOT RUN |
-| TC_UI_001 | Verify product name display | standard_user | NOT RUN |
-| TC_UI_002 | Verify product information consistency | standard_user | NOT RUN |
+| TC_ACC_008 | Verify visual behaviour | visual_user | FAIL |
+| TC_UI_001 | Verify product name display | standard_user | PASS |
+| TC_UI_002 | Verify product information consistency | standard_user | PASS |
 | TC_RESET_001 | Verify Reset App State | standard_user | RE-TEST |
-| TC_RESET_002 | Verify reset after page reload | standard_user | NOT RUN |
-| TC_CART_007 | Add all six products individually | standard_user | NOT RUN |
-| TC_CHECKOUT_007 | Verify Cancel Checkout | standard_user | NOT RUN |
+| TC_RESET_002 | Verify reset after page reload | standard_user | PASS |
+| TC_CART_007 | Add all six products individually | standard_user | PASS |
+| TC_CHECKOUT_007 | Verify Cancel Checkout | standard_user | PASS |
 
 ## 4. Additional Testing Observations
 
-### A. error_user – Exploratory Testing
+### A. problem_user – Product and Cart Testing
 
-The following behaviours were observed during exploratory testing:
+**Test Cases:** TC_ACC_002, TC_ACC_003
 
-- Product details appeared to be missing in some instances.
-- Z–A sorting produced an error message.
-- Price sorting showed intermittent errors.
-- Sauce Labs Bolt T-Shirt could not be added to the cart.
-- Remove button did not work from the inventory page.
-- Product removal worked from the shopping cart page.
+Actual observations:
 
-These observations require further verification and are not classified as general application defects.
+- Multiple product images displayed incorrect dog images.
+- Product details were incorrect.
+- Three products displayed Remove instead of Add to cart.
+- Add/remove button behaviour did not work as expected.
 
-### B. standard_user – Application State Observation
+**Result:** FAIL
 
-**TC_RESET_001 – Reset App State**
+### B. performance_glitch_user – Performance Testing
+
+**Test Cases:** TC_ACC_004, TC_ACC_005
+
+Actual observations:
+
+- Login experienced noticeable delay.
+- No loading indicator or progress feedback was displayed during login.
+- The screen appeared frozen during the delay.
+- Returning from cart to inventory experienced noticeable delay.
+- Returning from product details to inventory also experienced noticeable delay.
+
+**Result:** FAIL
+
+### C. visual_user – Visual Testing
+
+**Test Case:** TC_ACC_008
+
+Actual observations:
+
+- Product images did not match expected products.
+- Product sorting did not work as expected.
+- Cart product images were incorrectly aligned.
+- Product prices appeared associated with incorrect products.
+
+**Result:** FAIL
+
+### D. standard_user – UI and Functional Testing
+
+**Test Cases:** TC_UI_001, TC_UI_002
+
+Actual observations:
+
+- Product names displayed correctly.
+- Product names were consistent between inventory and product details.
+- Product descriptions and information were correct.
+- Sorting worked correctly.
+- Add to cart and Remove buttons worked correctly.
+- Navigation between cart and inventory worked correctly.
+- Checkout functionality worked.
+
+**Result:** PASS
+
+### E. Reset App State Observation
+
+**Test Case:** TC_RESET_001
 
 Actual observation:
+
 - Shopping cart was cleared.
 - Product button remained as Remove instead of changing back to Add to cart.
 
-Status: RE-TEST
+**Result:** RE-TEST
 
-### C. Checkout Observation
+### F. Checkout Observation
 
-**TC_CHECKOUT_006 – Complete an Order**
+**Test Case:** TC_CHECKOUT_006
 
 Actual result:
+
 - Order confirmation page appeared successfully.
 - Confirmation wording differed from the example in the test procedure.
 
-Status: PASS
+**Result:** PASS
 
-## 5. Testing Progress
+## 5. Additional Application-Level Defects
 
-- Original functional test cases: 25 completed.
-- Additional account-based and UI testing: In progress.
-- Total planned test cases: 39.
-- Confirmed passed: 26.
-- Re-test required: 3.
-- Not executed: 10.
+The following observations were identified outside the original test scenarios and will be documented separately in `defect-log.md`.
 
-## 6. Next Testing Activities
+| Defect ID | Description | Account |
+|---|---|---|
+| BUG-001 | Incorrect product images | problem_user |
+| BUG-002 | Incorrect product details | problem_user |
+| BUG-003 | Incorrect Add to cart / Remove button behaviour | problem_user |
+| BUG-004 | Noticeable login response delay | performance_glitch_user |
+| BUG-005 | Missing loading feedback during login | performance_glitch_user |
+| BUG-006 | Delay navigating from cart to inventory | performance_glitch_user |
+| BUG-007 | Delay navigating from product details to inventory | performance_glitch_user |
+| BUG-008 | Incorrect product images | visual_user |
+| BUG-009 | Product sorting malfunction | visual_user |
+| BUG-010 | Incorrect cart image alignment | visual_user |
+| BUG-011 | Incorrect product-price association | visual_user |
+| BUG-012 | Checkout button alignment issue | To be confirmed |
+| BUG-013 | Inventory product button alignment issue | To be confirmed |
+| BUG-014 | Cart data persists between different user sessions | visual_user / standard_user |
+| BUG-015 | Checkout possible with an empty cart | standard_user |
 
-1. Verify product behaviour using problem_user.
-2. Test performance_glitch_user.
-3. Re-test sorting and cart behaviour using error_user.
-4. Test visual behaviour using visual_user.
-5. Complete UI and application-state testing.
-6. Execute the remaining additional functional test cases.
-7. Document verified defects with screenshots and reproduction steps.
+**Note:** Duplicate or related observations will be reviewed and consolidated in the defect log. Severity and root cause will be finalised after further verification.
 
-**Final Deliverable:** Consolidated test execution report, test cases and defect documentation.
+## 6. Testing Progress and Conclusion
+
+- Total planned test cases: 39
+- Passed: 31
+- Failed: 5
+- Re-test required: 3
+- Not run: 0
+
+Testing covered functional workflows, negative scenarios, exploratory testing, account-specific behaviour, UI consistency and performance observations.
+
+The standard user account demonstrated expected behaviour across the tested functional scenarios. Special test accounts exposed several application-specific issues, including product display problems, navigation delays and visual inconsistencies.
+
+Additional application-level issues were identified concerning cart data persistence across user sessions and checkout availability with an empty cart.
+
+**Final Deliverables:**
+1. Test Plan
+2. Test Cases
+3. Test Execution Report
+4. Defect Log
+5. Supporting Test Evidence
+
+**Project Status:** Test execution completed. Defect documentation and evidence organisation in progress.
