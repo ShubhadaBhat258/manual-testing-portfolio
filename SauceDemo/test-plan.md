@@ -248,18 +248,18 @@ Total Planned Test Cases: 39
 Standard User Testing: 25 completed.
 
 Additional Account-Based Testing:
-In Progress.
+completed
 
 UI and Application State Testing:
-In Progress.
+Completed
 
-Test Execution Report: In Progress.
+Test Execution Report:Completed
 
-Defect Documentation: Pending verification.
+Defect Documentation: Created, retest pending
 
-Final Test Summary: Pending.
+Final Test Summary: Completed
 
-Overall Project Status: IN PROGRESS.
+Overall Project Status: Completed ; Retest once bugs are fixed
 
 ---
 
