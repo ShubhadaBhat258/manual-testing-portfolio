@@ -62,8 +62,6 @@ Steps:
 Expected Result:
 User should log in successfully and see the inventory page.
 
-Status: Not Run
-
 ### TC_LOGIN_002 – Login with invalid username
 Priority: High
 Type: Negative
@@ -77,7 +75,6 @@ Steps:
 Expected Result:
 An appropriate error message should be displayed.
 
-Status: Not Run
 
 ### TC_LOGIN_003 – Login with invalid password
 Priority: High
@@ -92,7 +89,6 @@ Steps:
 Expected Result:
 Login should fail and an error message should be displayed.
 
-Status: Not Run
 
 ### TC_LOGIN_004 – Login without username
 Priority: High
@@ -107,7 +103,6 @@ Steps:
 Expected Result:
 Validation message should be displayed for the missing username.
 
-Status: Not Run
 
 ### TC_LOGIN_005 – Login without password
 Priority: High
@@ -122,10 +117,6 @@ Steps:
 Expected Result:
 Validation message should be displayed for the missing password.
 
-Status: Not Run
-
--------------------------------------------------------------------------
-
 ## 3. Product Inventory Testing
 
 ### TC_PRODUCT_001 – Verify inventory page
@@ -139,7 +130,6 @@ Steps:
 Expected Result:
 Product listings, names, prices and images should be displayed correctly.
 
-Status: Not Run
 
 ### TC_PRODUCT_002 – View product details
 Priority: Medium
@@ -153,7 +143,6 @@ Expected Result:
 The selected product details page
 should be displayed.
 
-Status: Not Run
 
 ### TC_PRODUCT_003 – Navigate back to inventory
 Priority: Medium
@@ -166,8 +155,6 @@ Steps:
 Expected Result:
 User should return to the inventory page.
 
-Status: Not Run
-
 ### TC_PRODUCT_004 – Sort products by name A to Z
 Priority: Medium
 Type: Functional
@@ -178,8 +165,6 @@ Steps:
 
 Expected Result:
 Products should appear in alphabetical order.
-
-Status: Not Run
 
 ### TC_PRODUCT_005 – Sort products by name Z to A
 Priority: Medium
@@ -193,7 +178,6 @@ Expected Result:
 Products should appear in reverse
 alphabetical order.
 
-Status: Not Run
 
 ### TC_PRODUCT_006 – Sort products by price low to high
 Priority: Medium
@@ -206,7 +190,6 @@ Steps:
 Expected Result:
 Products should be displayed from lowest to highest price.
 
-Status: Not Run
 
 ### TC_PRODUCT_007 – Sort products by price high to low
 Priority: Medium
@@ -219,9 +202,6 @@ Steps:
 Expected Result:
 Products should be displayed from highest to lowest price.
 
-Status: Not Run
-
----
 
 ## 4. Shopping Cart Testing
 
@@ -236,7 +216,6 @@ Steps:
 Expected Result:
 Product should be added to the cart. Cart count should increase by one.
 
-Status: Not Run
 
 ### TC_CART_002 – Add multiple products to cart
 Priority: High
@@ -249,7 +228,6 @@ Steps:
 Expected Result:
 All selected products should be added and the cart count should be updated.
 
-Status: Not Run
 
 ### TC_CART_003 – Remove product from inventory
 Priority: Medium
@@ -263,7 +241,6 @@ Expected Result:
 Product should be removed from the cart.
 Cart count should be updated.
 
-Status: Not Run
 
 ### TC_CART_004 – Verify cart contents
 Priority: High
@@ -289,7 +266,6 @@ Steps:
 Expected Result:
 Selected product should be removed from the cart.
 
-Status: Not Run
 
 ### TC_CART_006 – Continue shopping
 Priority: Low
@@ -301,10 +277,6 @@ Steps:
 
 Expected Result:
 User should return to the inventory page.
-
-Status: Not Run
-
----
 
 ## 5. Checkout Testing
 
@@ -322,8 +294,6 @@ Steps:
 Expected Result:
 User should proceed to the checkout overview page.
 
-Status: Not Run
-
 ### TC_CHECKOUT_002 – Checkout without first name
 Priority: High
 Type: Negative
@@ -337,8 +307,6 @@ Steps:
 
 Expected Result:
 Validation message should be displayed.
-
-Status: Not Run
 
 ### TC_CHECKOUT_003 – Checkout without last name
 Priority: High
@@ -354,7 +322,6 @@ Steps:
 Expected Result:
 Validation message should be displayed.
 
-Status: Not Run
 
 ### TC_CHECKOUT_004 – Checkout without postal code
 Priority: High
@@ -370,8 +337,6 @@ Steps:
 Expected Result:
 Validation message should be displayed.
 
-Status: Not Run
-
 ### TC_CHECKOUT_005 – Verify order summary
 Priority: High
 Type: Functional
@@ -384,7 +349,6 @@ Steps:
 Expected Result:
 Selected products, item prices, subtotal, tax and total should be displayed correctly.
 
-Status: Not Run
 
 ### TC_CHECKOUT_006 – Complete an order
 Priority: High
@@ -397,10 +361,6 @@ Steps:
 
 Expected Result:
 Order confirmation message should be displayed successfully.
-
-Status: Not Run
-
----
 
 ## 6. Logout Testing
 
@@ -416,11 +376,6 @@ Steps:
 Expected Result:
 User should be logged out and returned to the login page.
 
-Status: Not Run
-
----
----
-
 ## 7. Account-Based Testing
 
 ### TC_ACC_001 – Verify Locked-Out User
@@ -433,8 +388,6 @@ Steps:
 
 Expected Result:
 Access should be denied with a locked-out error.
-
-Status: PASS
 
 ### TC_ACC_002 – Verify Product Details
 Account: problem_user
@@ -449,8 +402,6 @@ Expected Result:
 Record product image, name, description
 and price consistency.
 
-Status: Not Run
-
 ### TC_ACC_003 – Verify Cart Operations
 Account: problem_user
 
@@ -462,8 +413,6 @@ Steps:
 
 Expected Result:
 Record actual cart functionality.
-
-Status: Not Run
 
 ### TC_ACC_004 – Verify Login Response
 Account: performance_glitch_user
@@ -477,8 +426,6 @@ Expected Result:
 Application should complete login.
 Record actual response time.
 
-Status: Not Run
-
 ### TC_ACC_005 – Verify Page Navigation
 Account: performance_glitch_user
 
@@ -491,8 +438,6 @@ Steps:
 Expected Result:
 Pages should load without functional errors.
 Record actual delays.
-
-Status: Not Run
 
 ### TC_ACC_006 – Verify Sorting Behaviour
 Account: error_user
@@ -535,8 +480,6 @@ Steps:
 Expected Result:
 Record visual inconsistencies.
 
-Status: Not Run
-
 ---
 
 ## 8. UI Testing
@@ -553,8 +496,6 @@ Steps:
 Expected Result:
 Complete product name should be readable.
 
-Status: Not Run
-
 ### TC_UI_002 – Verify Product Information Consistency
 Account: standard_user
 
@@ -567,8 +508,6 @@ Steps:
 
 Expected Result:
 Product information should remain consistent.
-
-Status: Not Run
 
 ---
 
@@ -587,7 +526,6 @@ Expected Result:
 Cart should clear and product button should
 return to Add to cart.
 
-Status: Re-test Required
 
 Previous Observation:
 Cart cleared, but product button remained Remove.
@@ -604,7 +542,6 @@ Expected Result:
 Cart should remain empty and product buttons
 should show Add to cart.
 
-Status: Not Run
 
 ---
 
@@ -623,7 +560,6 @@ Expected Result:
 All six products should be added correctly.
 Cart count should reach six.
 
-Status: Not Run
 
 ### TC_CHECKOUT_007 – Verify Cancel Checkout
 Account: standard_user
@@ -639,18 +575,15 @@ Expected Result:
 User should return to inventory and
 selected cart items should remain.
 
-Status: Not Run
 
 ---
 
 ## 11. Test Execution Summary
 
-Total Test Cases: 39
-Executed: 26
-Passed: 26
-Failed: 0
-Blocked: 0
-Not Run: 13
-Execution Status: Pending
+Total planned test cases: 39
 
-Note: Actual test results will be updated after executing each test case.
+Passed: 31
+Failed: 5
+Re-test required: 3
+Not run: 0
+Testing covered functional workflows, negative scenarios, exploratory testing, account-specific behaviour, UI consistency and performance observations.
